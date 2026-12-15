@@ -128,50 +128,129 @@ Explore official AI websites, open the tools directly, and visit the companion b
 
 <div dir="rtl" align="center">
 
-### 🍋 دنبال ابزارهای بیشتر هستید؟ اینجا نقطهٔ شروع شماست.
+<a id="ai-frontier"></a>
+## 🖤🍋 ادامه مسیر کشف ابزارهای هوش مصنوعی | The AI Frontier
+
+**۱۰ ابزار بالا فقط نقطهٔ شروع‌اند؛ برای ادامه مسیر، سراغ این سه مطلب منتخب بروید و منابع و مسیرهای بیشتری در دنیای هوش مصنوعی کشف کنید.**
 
 </div>
 
 <div align="center">
 
-<a href="https://pourianex.blogspot.com/">
-<img src="https://img.shields.io/badge/🚀_ادامه_مسیر_در_وبلاگ-کشف_لینک‌های_بیشتر_هوش_مصنوعی-DFFF00?style=for-the-badge&labelColor=26351D" alt="برای دریافت لینک‌های مستقیم بیشتر هوش مصنوعی وارد وبلاگ شوید" />
+<table width="100%" border="1" bordercolor="#DFFF00" cellpadding="0" cellspacing="0">
+<tr>
+<td bgcolor="#111111" align="center">
+<br/>
+<a href="https://pourianex.blogspot.com/2026/12/the-artificial-intelligence-frontier.html?m=1" target="_blank" rel="noopener">
+<img src="https://img.shields.io/badge/THE%20AI%20FRONTIER-%D8%A7%D8%AF%D8%A7%D9%85%D9%87%20%D9%85%D8%B3%DB%8C%D8%B1%20%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-DFFF00?style=for-the-badge&labelColor=111111" alt="بنر دارک و لیمویی ادامه مسیر ابزارهای هوش مصنوعی و مطالعه مقاله‌های منتخب" />
 </a>
 
-</div>
+<h2><span>فراتر از فهرست ابزارها؛ مسیر را ادامه دهید</span></h2>
+<p><strong>برای کشف مقاله‌ها، راهنماها و منابع بیشتر هوش مصنوعی، یکی از بنرهای زیر را انتخاب کنید.</strong></p>
 
-<div dir="rtl" align="right">
-
-## 🌳 وبلاگ رسمی؛ دنیای بزرگ‌تری از هوش مصنوعی
-
-در وبلاگ، مسیر دسترسی به منابع و ابزارهای بیشتر را دنبال کنید:
-
-- فهرست‌ها و لینک‌های مستقیم سرویس‌های هوش مصنوعی
-- معرفی ابزارهای کاربردی و تازه‌های فناوری
-- پرامپت‌های حرفه‌ای برای تصویرسازی و تولید محتوای خلاقانه
-- منابع منتخب برای یادگیری، پژوهش و افزایش بهره‌وری
-
-**برای دریافت محتوای کامل‌تر، روی بنر زیر کلیک کنید و وارد وبلاگ شوید.**
-
-</div>
-
-<div align="center">
-
-<a href="https://pourianex.blogspot.com/">
-<img src="https://img.shields.io/badge/🌿_ورود_به_وبلاگ-لینک‌های_مستقیم_AI_و_مطالب_تازه-DFFF00?style=for-the-badge&labelColor=314B2B" alt="بنر دعوت به وبلاگ پوریا نکس برای لینک‌های هوش مصنوعی" />
+<table width="100%" border="0" cellpadding="10" cellspacing="6">
+<tr>
+<td align="center" width="33%" bgcolor="#202020">
+<a href="https://pourianex.blogspot.com/2026/12/beyond-tech-digital-frontier.html?m=1" target="_blank" rel="noopener">
+<img src="https://img.shields.io/badge/BEYOND%20TECH-%D9%85%D8%B1%D8%B2%D9%87%D8%A7%DB%8C%20%D8%AA%D8%A7%D8%B2%D9%87%20%D8%AF%D9%86%DB%8C%D8%A7%DB%8C%20%D8%AF%DB%8C%D8%AC%DB%8C%D8%AA%D8%A7%D9%84-DFFF00?style=for-the-badge&labelColor=111111" alt="مطالعه مقاله Beyond Tech Digital Frontier درباره مرزهای تازه دنیای دیجیتال" />
 </a>
+<br/><br/>
+<sub>Beyond Tech: Digital Frontier</sub>
+</td>
+<td align="center" width="33%" bgcolor="#202020">
+<a href="https://pourianex.blogspot.com/2026/12/the-artificial-intelligence-frontier.html?m=1" target="_blank" rel="noopener">
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-%D8%A7%D9%81%D9%82%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-DFFF00?style=for-the-badge&labelColor=111111" alt="مطالعه مقاله The Artificial Intelligence Frontier درباره افق هوش مصنوعی" />
+</a>
+<br/><br/>
+<sub>The Artificial Intelligence Frontier</sub>
+</td>
+<td align="center" width="33%" bgcolor="#202020">
+<a href="https://pourianex.blogspot.com/2026/12/blog-post_866.html?m=1" target="_blank" rel="noopener">
+<img src="https://img.shields.io/badge/MORE%20AI%20READING-%D9%85%D8%B7%D8%A7%D9%84%D8%B9%D9%87%20%D9%85%D9%82%D8%A7%D9%84%D9%87%20%D8%B3%D9%88%D9%85%20%D9%88%D8%A8%D9%84%D8%A7%DA%AF-DFFF00?style=for-the-badge&labelColor=111111" alt="ورود به مقاله سوم وبلاگ برای ادامه مطالعه و کشف مطالب بیشتر" />
+</a>
+<br/><br/>
+<sub>مقالهٔ سوم و ادامهٔ مطالعه</sub>
+</td>
+</tr>
+</table>
+
+<p><strong>⬇ برای ادامه ابزارهای هوش مصنوعی و دیدن مطالب بیشتر، روی بنرها کلیک کنید ⬇</strong></p>
+<a href="https://pourianex.blogspot.com/?m=1" target="_blank" rel="noopener">
+<img src="https://img.shields.io/badge/NEXT%20STOP-%DA%A9%D8%B4%D9%81%20%D9%85%D9%86%D8%A7%D8%A8%D8%B9%20%D9%88%20%D8%A7%D8%A8%D8%B2%D8%A7%D8%B1%D9%87%D8%A7%DB%8C%20%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1%20%D9%87%D9%88%D8%B4%20%D9%85%D8%B5%D9%86%D9%88%D8%B9%DB%8C-DFFF00?style=for-the-badge&labelColor=26351D" alt="ادامه مسیر برای دریافت لینک‌های بیشتر ابزارهای هوش مصنوعی در وبلاگ" />
+</a>
+<br/><br/>
+</td>
+</tr>
+</table>
 
 </div>
 
 <div dir="ltr" align="left">
 
-## 🌐 More AI resources on the blog
+### Continue exploring AI
 
-The companion blog is the next stop for additional direct AI links, technology updates, useful resources, and advanced image-generation prompts. Click the banner above to explore more.
+The ten direct AI tools above are only the beginning. Open the three featured articles in the dark-and-lime banner to continue exploring technology, artificial intelligence, and additional resources.
+
+</div>
+
+<div dir="rtl" align="center">
+
+<a id="daily-blog"></a>
+## 🌑🍋 وبلاگ رسمی؛ هر روز مطلب جدید
+
+**برای دنبال‌کردن مطالب تازه، معرفی ابزارهای هوش مصنوعی، لینک‌های مستقیم، خبرهای فناوری و پرامپت‌های حرفه‌ای، هر روز به وبلاگ سر بزنید.**
+
+</div>
+
+<div align="center">
+
+<table width="100%" border="1" bordercolor="#DFFF00" cellpadding="0" cellspacing="0">
+<tr>
+<td bgcolor="#111111" align="center">
+<br/>
+<a href="https://pourianex.blogspot.com/?m=1" target="_blank" rel="noopener">
+<img src="https://img.shields.io/badge/DAILY%20BLOG-%D9%87%D8%B1%20%D8%B1%D9%88%D8%B2%20%DB%8C%DA%A9%20%D9%85%D8%B7%D9%84%D8%A8%20%D8%AA%D8%A7%D8%B2%D9%87%20%D8%AF%D8%B1%20%D9%88%D8%A8%D9%84%D8%A7%DA%AF-DFFF00?style=for-the-badge&labelColor=111111" alt="بنر وبلاگ رسمی؛ هر روز مطلب جدید درباره هوش مصنوعی و فناوری" />
+</a>
+<h2>هر روز یک مطلب جدید؛ هر روز یک کشف تازه</h2>
+<p>برای مشاهده آخرین نوشته‌ها، لینک زیر را باز کنید و وبلاگ را دنبال کنید.</p>
+<a href="https://pourianex.blogspot.com/?m=1" target="_blank" rel="noopener"><strong>https://pourianex.blogspot.com/?m=1</strong></a>
+<br/><br/>
+<a href="https://pourianex.blogspot.com/?m=1" target="_blank" rel="noopener">
+<img src="https://img.shields.io/badge/VISIT%20THE%20BLOG-%D9%88%D8%B1%D9%88%D8%AF%20%D8%A8%D9%87%20%D9%88%D8%A8%D9%84%D8%A7%DA%AF%20%D9%88%20%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D9%87%20%D9%85%D8%B7%D8%A7%D9%84%D8%A8%20%D8%B1%D9%88%D8%B2%D8%A7%D9%86%D9%87-DFFF00?style=for-the-badge&labelColor=26351D" alt="ورود مستقیم به وبلاگ پوریا نکس و مشاهده مطالب روزانه" />
+</a>
+<br/><br/>
+</td>
+</tr>
+</table>
+
+</div>
+
+<div dir="ltr" align="left">
+
+### Official blog · New content every day
+
+Visit the blog regularly for new posts, direct AI links, technology updates, useful resources, and professional image-generation prompts.
 
 </div>
 
 ---
+
+
+<div dir="rtl" align="right">
+
+### 💚 مسیرهای بیشتر برای حمایت از پروژه
+
+برای حمایت اختیاری از توسعه و به‌روزرسانی این مرجع، می‌توانید از هر یک از درگاه‌های زیر استفاده کنید:
+
+</div>
+
+<div align="center">
+<a href="https://donito.me/pouria"><img src="https://img.shields.io/badge/حمایت_از_پروژه-Donito-DFFF00?style=for-the-badge&labelColor=26351D" alt="حمایت در دونیتو" /></a>
+<a href="https://hamibash.com/cafepersians"><img src="https://img.shields.io/badge/حمایت_از_پروژه-Hamibash-DFFF00?style=for-the-badge&labelColor=26351D" alt="حمایت در حامی‌باش" /></a>
+<a href="https://www.coffeebede.com/vitrino_ad"><img src="https://img.shields.io/badge/حمایت_از_پروژه-CoffeeBede-FFF000?style=for-the-badge&labelColor=26351D" alt="حمایت در کافه‌بده" /></a>
+<a href="https://www.coffeete.ir/Cafepersians"><img src="https://img.shields.io/badge/حمایت_از_پروژه-CoffeeTe-DFFF00?style=for-the-badge&labelColor=26351D" alt="حمایت در کافی‌ته" /></a>
+<a href="https://www.coffeebede.com/cafepersians.io"><img src="https://img.shields.io/badge/حمایت_تکمیلی-CoffeeBede-FFF000?style=for-the-badge&labelColor=26351D" alt="حمایت تکمیلی در کافه‌بده" /></a>
+</div>
 
 <div dir="rtl" align="right">
 
@@ -182,6 +261,10 @@ The companion blog is the next stop for additional direct AI links, technology u
 </div>
 
 <div align="center">
+
+<a href="https://www.coffeebede.com/vitrino_ad" target="_blank" rel="noopener"><img src="https://www.coffeebede.com/banner.svg?u=vitrino_ad" width="468" height="100" alt="برام یه قهوه بخر" /></a>
+
+<br/><br/>
 
 <a href="https://www.coffeebede.com/cafepersians.io">
   <img class="img-fluid" src="https://coffeebede.ir/DashboardTemplateV2/app-assets/images/banner/default-yellow.svg" alt="حمایت از پروژه از طریق کافه‌بده" />
