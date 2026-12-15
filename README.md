@@ -1,134 +1,234 @@
-<!--
-Repository: pourianex-ai-digital-hub
-Purpose: Bilingual Persian/English technology and AI resource hub.
-Visual identity: Dark forest green + fresh lemon; self-contained SVG banners.
--->
+<a name="top"></a>
 
 <div align="center">
 
-[![PouriaNex — فناوری، هوش مصنوعی و نوآوری دیجیتال](assets/blog-invite.svg)](https://pourianex.blogspot.com/)
+# 🍋 POURIANEX AI HUB 🌿
 
-# PouriaNex | مرکز منابع هوش مصنوعی و فناوری دیجیتال
+**The Bilingual Gateway to Artificial Intelligence · English ⇄ فارسی**  
+**دروازهٔ دوزبانهٔ هوش مصنوعی · فارسی ⇄ English**
 
-**AI Tools • Technology News • Cybersecurity • GNU/Linux • Open Source • Creative Prompts**
+<kbd>10 Direct AI Links ✓</kbd> <kbd>RTL فارسی ✓</kbd> <kbd>LTR English ✓</kbd> <kbd>Zero Images · Zero SVG ✓</kbd> <kbd>Dark Lemon × Park Green ✓</kbd>
 
-[وبلاگ رسمی](https://pourianex.blogspot.com/) · [فهرست ابزارهای هوش مصنوعی](AI_TOOLS.md) · [حمایت از پروژه](SUPPORT.md) · [ارتباط و تلگرام](TELEGRAM.md) · [نسخه وب و بنرها](index.html)
+[🇬🇧 English](#english) · [🇮🇷 فارسی](#persian) · [🤖 AI Links](AI-LINKS.md) · [🍋 Blog](BLOG.md) · [☕ Support](SUPPORT.md) · [💬 Contact](CONTACT.md)
 
-</div>
-
----
-
-<div dir="rtl" align="right">
-
-## معرفی فارسی
-
-**PouriaNex** یک درگاه مستقل برای دسترسی سریع به منابع فناوری، ابزارهای هوش مصنوعی، امنیت سایبری، گنو/لینوکس، نرم‌افزارهای کاربردی، پروژه‌های متن‌باز و پرامپت‌های تخصصی تصویرسازی است. هدف این مخزن، سازمان‌دهی پیوندهای مفید و هدایت مخاطب به وبلاگ رسمی و منابع معتبر است.
-
-در این صفحه، ده مسیر مستقیم به سرویس‌های شناخته‌شده هوش مصنوعی، پیوندهای حمایت از تولید محتوای مستقل و راه‌های ارتباطی رسمی گردآوری شده‌اند. برای معرفی‌ها و فهرست کامل‌تر، بنر وبلاگ را انتخاب کنید.
-
-</div>
-
-## About PouriaNex
-
-PouriaNex is an independent technology discovery hub for **artificial intelligence tools, cybersecurity, GNU/Linux, software, open-source projects, digital freedom, and advanced creative prompts**. This repository organizes useful direct links and connects readers to the official PouriaNex blog and community support channels.
-
-> **Editorial note:** The ten links below are a curated quick-access selection of official AI destinations. The blog’s dedicated directory article is linked separately; its full outbound link list could not be reliably extracted during repository preparation, so this README does not claim that these ten entries are an exact copy of that article.
-
----
-
-## 🍋 AI Quick Access | دسترسی مستقیم به ابزارهای هوش مصنوعی
-
-[![AI Directory — 10 Direct Links](assets/ai-directory.svg)](https://pourianex.blogspot.com/2026/12/beyond-tech-digital-frontier.html)
-
-| # | AI platform | Provider | Primary use |
-|---:|---|---|---|
-| 01 | [ChatGPT](https://chatgpt.com/) | OpenAI | دستیار هوش مصنوعی برای گفتگو، نگارش، تحلیل و کارهای چندمرحله‌ای |
-| 02 | [Google Gemini](https://gemini.google.com/) | Google | دستیار هوشمند و ابزارهای چندرسانه‌ای گوگل |
-| 03 | [Claude](https://claude.ai/) | Anthropic | دستیار هوش مصنوعی برای نگارش، تحلیل و کدنویسی |
-| 04 | [Microsoft Copilot](https://www.microsoft.com/en-us/copilot) | Microsoft | دستیار هوشمند مایکروسافت برای کار و تولید محتوا |
-| 05 | [Perplexity](https://www.perplexity.ai/) | Perplexity AI | جست‌وجو و پاسخ‌گویی هوشمند با ارجاع به منابع |
-| 06 | [DeepSeek](https://www.deepseek.com/en/) | DeepSeek | سامانه هوش مصنوعی و دستیار گفت‌وگومحور |
-| 07 | [Hugging Face](https://huggingface.co/) | Hugging Face | هاب مدل‌ها، دیتاست‌ها و اپلیکیشن‌های متن‌باز هوش مصنوعی |
-| 08 | [Leonardo AI](https://leonardo.ai/) | Leonardo.Ai | ابزار تولید و ویرایش تصویر و ویدئوی مولد |
-| 09 | [ElevenLabs](https://elevenlabs.io/) | ElevenLabs | ابزارهای صوت، گفتار، تبدیل متن به گفتار و دوبله هوشمند |
-| 10 | [Suno](https://suno.com/) | Suno | ابزار تولید موسیقی و آهنگ با هوش مصنوعی |
-
-**Continue:** [Open the full AI directory article on PouriaNex](<https://pourianex.blogspot.com/2026/12/beyond-tech-digital-frontier.html>) for the blog’s directory and additional context.
-
-<div dir="rtl" align="right">
-
-**برای ادامه و دریافت مسیرهای بیشتر هوش مصنوعی، روی بنر بالا کلیک کنید و وارد مقالهٔ راهنمای هوش مصنوعی در وبلاگ شوید.**
+<table>
+  <tr>
+    <td align="center">
+      🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢<br><br>
+      <a href="https://pourianex.blogspot.com/">
+        <strong>🍋 ENTER THE OFFICIAL POURIANEX BLOG 🍋</strong><br>
+        <strong>🌿 ورود به وبلاگ رسمی پوریانکس 🌿</strong><br><br>
+        <sub>Technology News · Professional Illustration Prompts · AI Tutorials</sub><br>
+        <sub>اخبار فناوری · پرامپت‌های حرفه‌ای تصویرسازی · آموزش هوش مصنوعی</sub>
+      </a><br><br>
+      🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢
+    </td>
+  </tr>
+</table>
 
 </div>
 
-Browse the complete directory on the [official PouriaNex blog](https://pourianex.blogspot.com/). Third-party services have their own terms, privacy policies, availability rules, and pricing; verify details on each official website before signing up or sharing personal information.
-
 ---
 
-## 🌿 Support Independent Content | حمایت از تولید محتوای مستقل
+<a name="english"></a>
 
-<div dir="rtl" align="right">
+## 🇬🇧 English · LTR
 
-اگر مطالب، ابزارها و راهنماهای منتشرشده برای شما مفید هستند، می‌توانید از ادامه فعالیت وبلاگ و پروژه کافه پرشینز از طریق درگاه‌های زیر حمایت کنید. حمایت کاملاً داوطلبانه است.
+**Welcome to POURIANEX AI HUB** — a warm, professional, bilingual gateway to the world's leading **artificial intelligence** platforms. Here you will find **10 direct AI links** — ChatGPT, Claude, Gemini, Copilot, Perplexity, DeepSeek, Grok, Meta AI, Le Chat and Qwen — plus the official **Pourianex blog** for technology news and professional illustration prompts, the official **Telegram channels**, and two direct **WhatsApp** lines.
 
+### 🤖 Be sure to click — the 10 direct AI links
+
+> **Every link opens the official AI chat directly. No middle pages. Click with confidence.**
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <a href="AI-LINKS.md">🍋 <strong>CLICK FOR MORE — OPEN THE FULL AI DIRECTORY</strong> 🍋<br>
+      <sub>برای دریافت لینک‌های مستقیم بیشتر، حتماً کلیک کنید</sub></a>
+    </td>
+  </tr>
+</table>
 </div>
 
-[![حمایت از پروژه در Donito](assets/support-donito.svg)](https://donito.me/pouria)
+| # | Platform | ⚡ Direct link | Best for |
+|:-:|:--|:--|:--|
+| 01 | 🍋 **ChatGPT** · OpenAI | **[chatgpt.com →](https://chatgpt.com/)** | All-round assistant, code & images |
+| 02 | 🌿 **Claude** · Anthropic | **[claude.ai →](https://claude.ai/)** | Deep reasoning & long-form writing |
+| 03 | 🍋 **Gemini** · Google | **[gemini.google.com →](https://gemini.google.com/)** | Multimodal AI connected to Google |
+| 04 | 🌿 **Copilot** · Microsoft | **[copilot.microsoft.com →](https://copilot.microsoft.com/)** | Web-grounded answers & image creation |
+| 05 | 🍋 **Perplexity** | **[perplexity.ai →](https://www.perplexity.ai/)** | Answer engine with live citations |
+| 06 | 🌿 **DeepSeek** | **[chat.deepseek.com →](https://chat.deepseek.com/)** | Powerful open reasoning models |
+| 07 | 🍋 **Grok** | **[grok.com →](https://grok.com/)** | Real-time answers from the web & X |
+| 08 | 🌿 **Meta AI** | **[meta.ai →](https://www.meta.ai/)** | Everyday assistant across Meta apps |
+| 09 | 🍋 **Le Chat** · Mistral | **[chat.mistral.ai →](https://chat.mistral.ai/)** | Fast European frontier assistant |
+| 10 | 🌿 **Qwen** · Alibaba | **[chat.qwen.ai →](https://chat.qwen.ai/)** | Multilingual chat, code & vision |
 
-[![حمایت از کافه پرشینز](assets/support-hamibash.svg)](https://hamibash.com/cafepersians)
+### 🍋 The official blog — your daily source of AI & technology
 
-[![حمایت در CoffeeBede](assets/support-coffeebede.svg)](https://www.coffeebede.com/vitrino_ad)
+<table>
+  <tr>
+    <td align="center">
+      🍋🌿🍋🌿🍋🌿🍋🌿🍋🌿🍋🌿🍋<br><br>
+      <a href="https://pourianex.blogspot.com/">
+        <strong>🌟 POURIANEX — OFFICIAL BLOG 🌟</strong><br><br>
+        <sub>Technology news · Professional illustration prompts · AI tutorials</sub><br><br>
+        👉 <strong>CLICK TO ENTER THE BLOG</strong> 👈
+      </a><br><br>
+      🍋🌿🍋🌿🍋🌿🍋🌿🍋🌿🍋🌿🍋
+    </td>
+  </tr>
+</table>
 
-[![حمایت از کافه پرشینز در CoffeeTe](assets/support-coffeete.svg)](https://www.coffeete.ir/Cafepersians)
+### 📣 Official Telegram channels
 
-Detailed links and descriptions: [SUPPORT.md](SUPPORT.md).
+<table>
+  <tr>
+    <td align="center">
+      📣 <strong>SUBSCRIBE TO THE OFFICIAL TELEGRAM CHANNELS</strong><br>
+      <sub>Receive the latest technology news and professional prompts for illustration.</sub><br><br>
+      <a href="https://wa.me/989115682541?text=%D8%B3%D9%84%D8%A7%D9%85%D8%9B%20%D9%84%D8%B7%D9%81%D8%A7%D9%8B%20%D9%84%DB%8C%D9%86%DA%A9%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%B1%D8%B3%D9%85%DB%8C%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%D9%BE%D9%88%D8%B1%DB%8C%D8%A7%D9%86%DA%A9%D8%B3%20%D8%B1%D8%A7%20%D8%A8%D9%81%D8%B1%D8%B3%D8%AA%DB%8C%D8%AF.">
+        💬 <strong>SEND A WHATSAPP MESSAGE TO RECEIVE THE OFFICIAL CHANNEL LINK</strong><br>
+        <sub>برای دریافت لینک کانال رسمی تلگرام، در واتساپ پیام بدهید</sub>
+      </a>
+    </td>
+  </tr>
+</table>
+
+### 💬 WhatsApp — send a message
+
+<table>
+  <tr>
+    <td align="center">
+      💬🟢💬🟢💬🟢💬<br>
+      <a href="https://wa.me/989115682541?text=%D8%B3%D9%84%D8%A7%D9%85%D8%9B%20%D8%A7%D8%B2%20%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8%20%D9%BE%D9%88%D8%B1%DB%8C%D8%A7%D9%86%DA%A9%D8%B3%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.">
+        <strong>WhatsApp · Line 1 — واتساپ · خط ۱</strong><br>
+        <strong>+98 911 568 2541</strong><br>
+        📨 <strong>Send a message | ارسال پیام</strong>
+      </a><br>💬🟢💬🟢💬🟢💬
+    </td>
+    <td align="center">
+      💬🟢💬🟢💬🟢💬<br>
+      <a href="https://wa.me/989037860640?text=%D8%B3%D9%84%D8%A7%D9%85%D8%9B%20%D8%A7%D8%B2%20%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8%20%D9%BE%D9%88%D8%B1%DB%8C%D8%A7%D9%86%DA%A9%D8%B3%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.">
+        <strong>WhatsApp · Line 2 — واتساپ · خط ۲</strong><br>
+        <strong>+98 903 786 0640</strong><br>
+        📨 <strong>Send a message | ارسال پیام</strong>
+      </a><br>💬🟢💬🟢💬🟢💬
+    </td>
+  </tr>
+</table>
+
+### ☕ Support the blog & the Telegram channels
+
+<table>
+  <tr>
+    <td align="center"><a href="https://donito.me/pouria">☕ <strong>Donito</strong><br><sub>donito.me/pouria</sub></a></td>
+    <td align="center"><a href="https://hamibash.com/cafepersians">🍋 <strong>Hamibash</strong><br><sub>hamibash.com/cafepersians</sub></a></td>
+    <td align="center"><a href="https://www.coffeebede.com/vitrino_ad">🌿 <strong>CoffeeBede</strong><br><sub>coffeebede.com/vitrino_ad</sub></a></td>
+    <td align="center"><a href="https://www.coffeete.ir/Cafepersians">💚 <strong>Coffeete</strong><br><sub>coffeete.ir/Cafepersians</sub></a></td>
+  </tr>
+</table>
 
 ---
 
-## 📡 Official Telegram Channels | کانال‌های رسمی تلگرام
+<a name="persian"></a>
 
-<div dir="rtl" align="right">
+<div dir="rtl">
 
-برای دریافت لینک عضویت در کانال‌های رسمی تلگرام و دنبال‌کردن تازه‌ترین اخبار فناوری و پرامپت‌های حرفه‌ای تصویرسازی، از طریق یکی از دو بنر مستقل واتساپ پیام ارسال کنید. لینک کانال‌ها در پاسخ برای شما فرستاده می‌شود.
+## 🇮🇷 فارسی · RTL
 
-</div>
+**به «هاب هوش مصنوعی پوریانکس» خوش آمدید** — دروازه‌ای گرم، حرفه‌ای و دوزبانه به سوی برترین پلتفرم‌های **هوش مصنوعی** جهان. در اینجا **۱۰ لینک مستقیم هوش مصنوعی** (چت‌جی‌پی‌تی، کلود، جمینای، کوپایلت، پرپلکسیتی، دیپ‌سیک، گراک، متا AI، لو‌شَت و کیوِن)، **وبلاگ رسمی پوریانکس** برای اخبار فناوری و پرامپت‌های حرفه‌ای تصویرسازی، **کانال‌های رسمی تلگرام** و دو خط مستقیم **واتساپ** در اختیار شماست.
 
-[![WhatsApp contact 1 — receive official Telegram links](assets/whatsapp-1.svg)](https://wa.me/989115682541?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA%20%D9%84%DB%8C%D9%86%DA%A9%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%B1%D8%B3%D9%85%DB%8C%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%D9%BE%D9%88%D8%B1%DB%8C%D8%A7%20%D9%86%DA%A9%D8%B3%20%D9%88%20%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%20%D8%A8%D9%87%20%D8%AA%D8%A7%D8%B2%D9%87%E2%80%8C%D8%AA%D8%B1%DB%8C%D9%86%20%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1%20%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C%20%D9%88%20%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C%20%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%D8%B3%D8%A7%D8%B2%DB%8C%D8%8C%20%D9%84%D8%B7%D9%81%D8%A7%D9%8B%20%D9%84%DB%8C%D9%86%DA%A9%20%D8%B9%D8%B6%D9%88%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D9%86%20%D8%A7%D8%B1%D8%B3%D8%A7%D9%84%20%DA%A9%D9%86%DB%8C%D8%AF.)
+### 🤖 حتماً کلیک کنید — ۱۰ لینک مستقیم هوش مصنوعی
 
-[![WhatsApp contact 2 — receive official Telegram links](assets/whatsapp-2.svg)](https://wa.me/989037860640?text=%D8%B3%D9%84%D8%A7%D9%85%D8%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%AF%D8%B1%DB%8C%D8%A7%D9%81%D8%AA%20%D9%84%DB%8C%D9%86%DA%A9%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%B1%D8%B3%D9%85%DB%8C%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%D9%BE%D9%88%D8%B1%DB%8C%D8%A7%20%D9%86%DA%A9%D8%B3%20%D9%88%20%D8%AF%D8%B3%D8%AA%D8%B1%D8%B3%DB%8C%20%D8%A8%D9%87%20%D8%AA%D8%A7%D8%B2%D9%87%E2%80%8C%D8%AA%D8%B1%DB%8C%D9%86%20%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1%20%D9%81%D9%86%D8%A7%D9%88%D8%B1%DB%8C%20%D9%88%20%D9%BE%D8%B1%D8%A7%D9%85%D9%BE%D8%AA%E2%80%8C%D9%87%D8%A7%DB%8C%20%D8%AD%D8%B1%D9%81%D9%87%E2%80%8C%D8%A7%DB%8C%20%D8%AA%D8%B5%D9%88%DB%8C%D8%B1%D8%B3%D8%A7%D8%B2%DB%8C%D8%8C%20%D9%84%D8%B7%D9%81%D8%A7%D9%8B%20%D9%84%DB%8C%D9%86%DA%A9%20%D8%B9%D8%B6%D9%88%DB%8C%D8%AA%20%D8%B1%D8%A7%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D9%85%D9%86%20%D8%A7%D8%B1%D8%B3%D8%A7%D9%84%20%DA%A9%D9%86%DB%8C%D8%AF.)
+> **هر لینک، مستقیماً چت رسمی هوش مصنوعی را باز می‌کند؛ بدون هیچ صفحهٔ واسط. با اطمینان کلیک کنید.**
 
-Each banner opens a separate WhatsApp conversation with a pre-written Persian message. The two contact numbers are intentionally kept separate.
+<table>
+  <tr>
+    <td align="center">
+      <a href="AI-LINKS.md">🍋 <strong>برای لینک‌های مستقیم بیشتر، حتماً کلیک کنید</strong> 🍋<br>
+      <sub>CLICK FOR MORE — OPEN THE FULL AI DIRECTORY</sub></a>
+    </td>
+  </tr>
+</table>
 
----
+| # | پلتفرم | ⚡ لینک مستقیم | بهترین کاربرد |
+|:-:|:--|:--|:--|
+| ۰۱ | 🍋 **ChatGPT** · OpenAI | **[chatgpt.com ←](https://chatgpt.com/)** | دستیار همه‌فن‌حریف؛ کد و تصویر |
+| ۰۲ | 🌿 **Claude** · Anthropic | **[claude.ai ←](https://claude.ai/)** | استدلال عمیق و نگارش متن‌های بلند |
+| ۰۳ | 🍋 **Gemini** · Google | **[gemini.google.com ←](https://gemini.google.com/)** | هوش مصنوعی چندوجهی متصل به گوگل |
+| ۰۴ | 🌿 **Copilot** · Microsoft | **[copilot.microsoft.com ←](https://copilot.microsoft.com/)** | پاسخ‌های متصل به وب و ساخت تصویر |
+| ۰۵ | 🍋 **Perplexity** | **[perplexity.ai ←](https://www.perplexity.ai/)** | موتور پاسخ‌گو با ارجاع زنده |
+| ۰۶ | 🌿 **DeepSeek** | **[chat.deepseek.com ←](https://chat.deepseek.com/)** | مدل‌های استدلالی قدرتمند و متن‌باز |
+| ۰۷ | 🍋 **Grok** | **[grok.com ←](https://grok.com/)** | پاسخ‌های لحظه‌ای از وب و شبکهٔ X |
+| ۰۸ | 🌿 **Meta AI** | **[meta.ai ←](https://www.meta.ai/)** | دستیار روزمره در اکوسیستم متا |
+| ۰۹ | 🍋 **Le Chat** · Mistral | **[chat.mistral.ai ←](https://chat.mistral.ai/)** | دستیار سریع اروپایی از میسترال |
+| ۱۰ | 🌿 **Qwen** · Alibaba | **[chat.qwen.ai ←](https://chat.qwen.ai/)** | گفتگوی چندزبانه، کد و بینایی |
 
-## 📚 Repository Guide | راهنمای فایل‌ها
+### 🍋 وبلاگ رسمی — منبع روزانهٔ هوش مصنوعی و فناوری
 
-| File | Purpose |
-|---|---|
-| [`AI_TOOLS.md`](AI_TOOLS.md) | Ten direct AI links with brief Persian and English descriptions. |
-| [`SUPPORT.md`](SUPPORT.md) | All four independent support destinations. |
-| [`TELEGRAM.md`](TELEGRAM.md) | How to request the official Telegram channel links. |
-| [`SEO.md`](SEO.md) | Suggested GitHub description, topics, and ethical SEO checklist. |
-| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Guidelines for suggesting links and corrections. |
-| [`index.html`](index.html) | Standalone bilingual landing page; no external assets or JavaScript required. |
-| [`assets/`](assets/) | Self-contained SVG banners in the dark forest-green and lemon theme; editable text sources are in `assets/source-svg-text/`. |
-| [`.gitignore`](.gitignore) | Common local/editor/build exclusions. |
+<table>
+  <tr>
+    <td align="center">
+      🍋🌿🍋🌿🍋🌿🍋🌿🍋🌿🍋🌿🍋<br><br>
+      <a href="https://pourianex.blogspot.com/">
+        <strong>🌟 پوریانکس — وبلاگ رسمی 🌟</strong><br><br>
+        <sub>اخبار فناوری · پرامپت‌های حرفه‌ای تصویرسازی · آموزش هوش مصنوعی</sub><br><br>
+        👈 <strong>برای ورود به وبلاگ کلیک کنید</strong> 👉
+      </a><br><br>
+      🍋🌿🍋🌿🍋🌿🍋🌿🍋🌿🍋🌿🍋
+    </td>
+  </tr>
+</table>
 
----
+### 📣 کانال‌های رسمی تلگرام
 
-## 🔎 Search Topics | کلیدواژه‌ها
+<table>
+  <tr>
+    <td align="center">
+      📣 <strong>در کانال‌های رسمی تلگرام عضو شوید</strong><br>
+      <sub>تازه‌ترین اخبار فناوری و پرامپت‌های حرفه‌ای تصویرسازی را دریافت کنید.</sub><br><br>
+      <a href="https://wa.me/989037860640?text=%D8%B3%D9%84%D8%A7%D9%85%D8%9B%20%D9%84%D8%B7%D9%81%D8%A7%D9%8B%20%D9%84%DB%8C%D9%86%DA%A9%20%DA%A9%D8%A7%D9%86%D8%A7%D9%84%20%D8%B1%D8%B3%D9%85%DB%8C%20%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85%20%D9%BE%D9%88%D8%B1%DB%8C%D8%A7%D9%86%DA%A9%D8%B3%20%D8%B1%D8%A7%20%D8%A8%D9%81%D8%B1%D8%B3%D8%AA%DB%8C%D8%AF.">
+        💬 <strong>برای دریافت لینک کانال رسمی، در واتساپ پیام بدهید</strong><br>
+        <sub>SEND A WHATSAPP MESSAGE TO RECEIVE THE OFFICIAL CHANNEL LINK</sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
-`PouriaNex` · `AI tools` · `Artificial Intelligence` · `Persian technology` · `هوش مصنوعی` · `ابزار هوش مصنوعی` · `اخبار فناوری` · `Cybersecurity` · `GNU/Linux` · `Open Source` · `Creative AI` · `AI image generation` · `پرامپت تصویرسازی` · `Digital Freedom`
+### 💬 واتساپ — ارسال پیام
 
----
+<table>
+  <tr>
+    <td align="center">
+      💬🟢💬🟢💬🟢💬<br>
+      <a href="https://wa.me/989115682541?text=%D8%B3%D9%84%D8%A7%D9%85%D8%9B%20%D8%A7%D8%B2%20%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8%20%D9%BE%D9%88%D8%B1%DB%8C%D8%A7%D9%86%DA%A9%D8%B3%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.">
+        <strong>واتساپ · خط ۱ — WhatsApp</strong><br>
+        <strong>+۹۸ ۹۱۱ ۵۶۸ ۲۵۴۱</strong><br>
+        📨 <strong>ارسال پیام | Send a message</strong>
+      </a><br>💬🟢💬🟢💬🟢💬
+    </td>
+    <td align="center">
+      💬🟢💬🟢💬🟢💬<br>
+      <a href="https://wa.me/989037860640?text=%D8%B3%D9%84%D8%A7%D9%85%D8%9B%20%D8%A7%D8%B2%20%DA%AF%DB%8C%D8%AA%E2%80%8C%D9%87%D8%A7%D8%A8%20%D9%BE%D9%88%D8%B1%DB%8C%D8%A7%D9%86%DA%A9%D8%B3%20%D9%BE%DB%8C%D8%A7%D9%85%20%D9%85%DB%8C%E2%80%8C%D8%AF%D9%87%D9%85.">
+        <strong>واتساپ · خط ۲ — WhatsApp</strong><br>
+        <strong>+۹۸ ۹۰۳ ۷۸۶ ۰۶۴۰</strong><br>
+        📨 <strong>ارسال پیام | Send a message</strong>
+      </a><br>💬🟢💬🟢💬🟢💬
+    </td>
+  </tr>
+</table>
 
-## ⚠️ Important Notice | نکته مهم
+### ☕ حمایت از وبلاگ و کانال‌های تلگرام
 
-This repository is a curated navigation resource, not an endorsement, security audit, or guarantee for any third-party service. External websites may change, become unavailable, or update their terms. Always check the official domain, privacy policy, pricing, and applicable rules before using a service.
-
-<div dir="rtl" align="right">
-
-این مخزن صرفاً یک راهنمای پیوند و دسترسی است و به معنی تأیید تجاری، بررسی امنیتی یا تضمین عملکرد وب‌سایت‌های ثالث نیست. پیش از ثبت‌نام، پرداخت یا ارسال اطلاعات شخصی، دامنه رسمی و شرایط استفاده هر سرویس را بررسی کنید.
+<table>
+  <tr>
+    <td align="center"><a href="https://donito.me/pouria">☕ <strong>دونیتو</strong><br><sub>donito.me/pouria</sub></a></td>
+    <td align="center"><a href="https://hamibash.com/cafepersians">🍋 <strong>حامی‌باش</strong><br><sub>hamibash.com/cafepersians</sub></a></td>
+    <td align="center"><a href="https://www.coffeebede.com/vitrino_ad">🌿 <strong>کافی‌بده</strong><br><sub>coffeebede.com/vitrino_ad</sub></a></td>
+    <td align="center"><a href="https://www.coffeete.ir/Cafepersians">💚 <strong>کافی‌تی</strong><br><sub>coffeete.ir/Cafepersians</sub></a></td>
+  </tr>
+</table>
 
 </div>
 
@@ -136,12 +236,31 @@ This repository is a curated navigation resource, not an endorsement, security a
 
 <div align="center">
 
-## The next stop is PouriaNex | مقصد بعدی: وبلاگ رسمی
+<details>
+<summary>🔎 SEO Keywords · کلیدواژه‌ها</summary>
+<br>
+<b>English:</b> artificial intelligence, AI tools, direct AI links, AI directory, ChatGPT, Claude, Gemini, Copilot, Perplexity, DeepSeek, Grok, Meta AI, Le Chat, Qwen, LLM, chatbots, prompt engineering, illustration prompts, technology news, Persian AI community.<br><br>
+<b>فارسی:</b> هوش مصنوعی، ابزارهای هوش مصنوعی، لینک مستقیم هوش مصنوعی، چت‌جی‌پی‌تی، کلود، جمینای، کوپایلت، پرپلکسیتی، دیپ‌سیک، گراک، کیوِن، پرامپت، پرامپت تصویرسازی، اخبار فناوری، پوریانکس، کانال تلگرام، پشتیبانی واتساپ.
+</details>
 
-[![Visit the official PouriaNex blog](assets/blog-invite.svg)](https://pourianex.blogspot.com/)
+<br>
 
-**Powered by Innovation. Driven by Vision. Built for Discovery.**
+<table>
+  <tr>
+    <td align="center">
+      🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢<br><br>
+      <a href="https://pourianex.blogspot.com/">
+        <strong>🍋🌿 POURIANEX.BLOGSPOT.COM 🌿🍋</strong><br><br>
+        <strong>THE JOURNEY CONTINUES ON THE BLOG — CLICK NOW</strong><br>
+        <strong>سفر در وبلاگ ادامه دارد — همین حالا کلیک کنید</strong>
+      </a><br><br>
+      🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢🍋🟢
+    </td>
+  </tr>
+</table>
 
-[Open PouriaNex Blog](https://pourianex.blogspot.com/)
+<sub>🍋 POURIANEX AI HUB · MIT License · Made with 💚 for the Persian & English AI community</sub><br>
+<sub>ساخته‌شده با 💚 برای جامعهٔ هوش مصنوعی فارسی و انگلیسی</sub><br><br>
+<a href="#top">⬆ Back to top | بازگشت به بالا</a>
 
 </div>
